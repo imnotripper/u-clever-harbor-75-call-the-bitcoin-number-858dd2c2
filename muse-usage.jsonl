@@ -1,0 +1,2 @@
+{"agent_id": "3890c32b-c182-4f32-836e-897491d91daf", "message_id": "6e36ccc2-2189-8aa5-e461-f81f8402e97f", "created_at": 1796520330, "input_tokens": 352303, "output_tokens": 808, "model": "muse-spark-1.3"}
+{"agent_id": "3890c32b-c182-4f32-836e-897491d91daf", "message_id": "85f0492d-5131-4efa-9eb7-8c9cf2d934cf", "created_at": 1796520300, "input_tokens": 5783609, "output_tokens": 35635, "model": "muse-spark-1.3"}
